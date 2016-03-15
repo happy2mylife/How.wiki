@@ -1,0 +1,1 @@
+# ・2段のifにせず。where clause
